@@ -222,4 +222,5 @@ __marimo__/
 # DELOS ADDITIONS
 docs/data
 docs/drizzled
-old_repo
+old_repo/astrodrizzled
+old_repo/output
